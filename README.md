@@ -1,5 +1,9 @@
-# Open Source mioty Demokit
-A simple breakout board for the RPi Pico + HopeRF mioty example, it can help you getting started evaluating mioty with very inexpensive and broadly available hardware.
+# TS-UNB Demokit
+**Open-source Raspberry Pi Pico + HopeRF RFM69 breakout board for TS-UNB (ETSI TS 103 357), works with mioty® networks.**
+
+It helps you get started evaluating TS-UNB and mioty® networks with very inexpensive and broadly available hardware.
+
+> Formerly `mioty-demokit`. Renamed because mioty® is a registered trademark and this project is not affiliated with its owners. Board revision v0.2 has no mioty logo or name on the silkscreen; otherwise it is identical to v0.1 (same copper, mask and drill files). Old links redirect.
 This project is provided as-is, without any support or warranty.
 
 ![Rendering](img/render.png)
@@ -37,7 +41,8 @@ This is a simple breakout board with the following features:
 # Software
 Software for this project can be found here:
 - [TS-UNB library for RPi Pico + HopeRF](https://github.com/mioty-iot/TS-UNB-Lib-Pico)
-- [mioty End-Point example with the TS-UNB library](https://github.com/phaseshifted-iot/mioty-pico-endpoint)
+- [TS-UNB Pico End-Point example with the TS-UNB library](https://github.com/phaseshifted-iot/tsunb-pico-endpoint)
+- [TsUnbUplink Arduino library](https://github.com/phaseshifted-iot/tsunb-uplink-arduino) (RP2040 support for this board is planned)
 
 # How to get this Demo-Kit
 Just order some pieces of this demo-kit from your favorite PCB manufacturer. It shouldn't cost you more than a couple of dollars.
@@ -65,5 +70,10 @@ If you don't want to deal with KiCAD, you can just use the files in the /export 
 - **Grove:** Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical
 
 # Finished Board
-Done! Now you can start writing code and test your mioty Demo Kit!
+Done! Now you can start writing code and test your demokit!
 ![soldered example](img/soldered.jpg)
+
+*Photo: v0.1 prototype; the old logo and tagline are covered in the photo, v0.2 no longer has them.*
+
+# Trademarks
+mioty® is a registered trademark of Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.; the mioty logo is a registered trademark of MIOTY Alliance e.V. This project is not affiliated with, endorsed by or certified by Fraunhofer, the MIOTY Alliance or Sisvel. "mioty" is used only to describe compatibility.
